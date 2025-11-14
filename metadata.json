@@ -1,0 +1,5 @@
+{
+  "name": "React To-Do List App",
+  "description": "A dynamic and visually appealing To-Do list application built with React, TypeScript, and Tailwind CSS. Users can add, remove, and mark tasks as complete with a clean and responsive interface.",
+  "requestFramePermissions": []
+}
